@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://athkar-alsahihayn.github.io/sitemap.xml
