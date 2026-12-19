@@ -1,0 +1,22 @@
+name: unpack-quran
+on:
+  push:
+    paths:
+      - 'quran.zip'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    if: ${{ hashFiles('quran.zip') != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack quran.zip into the repo
+        run: |
+          unzip -o quran.zip -d .
+          rm -f quran.zip
+          git config user.name "athkar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Unpack quran section [skip ci]"
+          git push
