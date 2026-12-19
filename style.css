@@ -69,6 +69,8 @@ footer{max-width:1000px;margin:20px auto 0;padding:26px 22px 46px;color:var(--mu
   font-size:.88rem;border-top:1px solid var(--line)}
 footer a{color:var(--green);text-decoration:none}
 
+.pimg{width:100%;height:auto;display:block;border-radius:14px;margin:0 0 26px}
+
 /* ---------- listen block ---------- */
 .listen{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 24px;padding:13px 16px;
   border:1px solid var(--line);border-radius:12px;background:#fff}
