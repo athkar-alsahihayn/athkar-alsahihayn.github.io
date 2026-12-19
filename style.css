@@ -1,54 +1,81 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap');
-body{margin:0;font-family:"Noto Naskh Arabic",Georgia,serif;background:#fbfaf7;color:#1f2937;line-height:1.8}
-header{background:#14785a;color:#fff;padding:18px 20px}
-header a{color:#fff;text-decoration:none;font-weight:700;font-size:1.2rem}
-main{max-width:900px;margin:0 auto;padding:24px 18px}
-h1{font-size:1.9rem;line-height:1.5;margin:.2em 0}
-.ref{color:#6b7280;margin:0 0 24px}
-.dua{background:#f2f7f4;border-right:6px solid #14785a;border-radius:12px;padding:22px;font-size:1.45rem;line-height:2.5;margin:0 0 26px}
-h2{font-size:1.2rem;margin:26px 0 8px}
-.en{direction:ltr;text-align:left;color:#374151}
-ul{padding-right:20px}
-.src{font-size:.85rem;color:#6b7280;border-top:1px solid #e5e7eb;padding-top:14px;margin-top:30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:24px}
-.card{background:#fff;border:1px solid #e8e6e0;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit}
-.card img{width:100%;display:block}
-.card div{padding:12px 14px}
-.card b{display:block;font-size:1.05rem}
-.card span{font-size:.8rem;color:#6b7280}
-footer{max-width:900px;margin:40px auto;padding:0 18px 40px;color:#6b7280;font-size:.85rem}
-.bookbar{margin:14px auto;max-width:980px;padding:0 12px}
-.bookbar a{display:block;background:#0e5c46;color:#fff;text-decoration:none;border-radius:12px;padding:14px 16px}
-.bookbar b{display:block;font-size:17px;margin-bottom:4px}
-.bookbar span{display:block;font-size:13px;line-height:1.7;opacity:.92}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap');
 
-/* ---------- cross-link promo banner ---------- */
-.promo{position:relative;display:flex;align-items:center;justify-content:space-between;gap:26px;
-  background:linear-gradient(102deg,#082f24 0%,#0b4a38 48%,#12684f 100%);color:#fff;text-decoration:none;
-  border-radius:18px;padding:26px 30px;overflow:hidden;box-shadow:0 12px 30px rgba(8,47,36,.20);margin:22px 0;
-  border-top:4px solid #c8a04a}
-.promo::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.085' stroke-width='1'%3E%3Cpath d='M42 2 82 42 42 82 2 42z'/%3E%3Cpath d='M42 22 62 42 42 62 22 42z'/%3E%3C/g%3E%3C/svg%3E")}
-.promo-body{position:relative;display:block;min-width:0}
-.promo-kicker{display:block;font-family:"Noto Kufi Arabic",Tahoma,sans-serif;font-size:12.5px;font-weight:700;
-  letter-spacing:.08em;color:#e3c98d;margin-bottom:9px}
-.promo-kicker em{font-style:normal;font-weight:400;font-size:11.5px;letter-spacing:0;color:rgba(255,255,255,.58);
-  direction:ltr;display:inline-block;margin-inline-start:13px;vertical-align:1px}
-.promo-kicker em::before{content:"·";margin-inline-end:8px;color:#c8a04a;font-size:14px;vertical-align:-1px}
-.promo-h{display:block;font-family:"Noto Kufi Arabic",Tahoma,sans-serif;font-size:22px;font-weight:700;line-height:1.55;margin:0 0 7px}
-.promo-p{display:block;font-size:15px;line-height:1.8;color:rgba(255,255,255,.86);max-width:54ch}
-.promo-cta{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#082f24;
-  font-family:"Noto Kufi Arabic",Tahoma,sans-serif;font-size:15px;font-weight:700;padding:13px 22px;border-radius:999px;white-space:nowrap}
-.promo-cta i{font-style:normal;font-size:17px;line-height:1}
-.promo:hover .promo-cta{background:#e3c98d}
-.promo.compact{border-radius:14px;padding:17px 22px;margin:34px 0 0;gap:18px;border-top-width:3px}
-.promo.compact .promo-h{font-size:16.5px;margin-bottom:5px}
-.promo.compact .promo-kicker{font-size:11.5px;margin-bottom:7px}
-.promo.compact .promo-p{font-size:13px}
-.promo.compact .promo-cta{font-size:13.5px;padding:11px 17px}
-@media (max-width:640px){
-  .promo{flex-direction:column;align-items:stretch;gap:16px;padding:22px;border-radius:16px}
-  .promo-h{font-size:18px}.promo-p{font-size:13.5px}
-  .promo-cta{justify-content:center;padding:14px 18px}
-  .promo-kicker em{display:none}
+:root{
+  --paper:#fbfaf6; --ink:#16211c; --green:#0f5b45; --green-deep:#0a3d2e;
+  --muted:#6f7d75; --line:#e6e2d8; --gold:#b08d3f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Naskh Arabic",Georgia,serif;font-size:19px;line-height:1.95;
+  -webkit-text-size-adjust:100%}
+
+/* ---------- header ---------- */
+header{background:transparent;color:var(--ink);padding:22px 20px 18px;
+  border-bottom:1px solid var(--line)}
+header .wrap{max-width:1000px;margin:0 auto;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header a{color:var(--ink);text-decoration:none;font-weight:700;font-size:1.15rem;letter-spacing:.2px}
+header a.brand{font-size:1.3rem;color:var(--green)}
+header nav{margin-inline-start:auto;display:flex;gap:18px;flex-wrap:wrap}
+header nav a{font-weight:400;font-size:.95rem;color:var(--muted)}
+header nav a:hover{color:var(--green)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--green);color:#fff}
+.hero .wrap{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:64px 22px 58px}
+.hero h1{font-size:2.6rem;line-height:1.35;margin:0 0 14px;font-weight:700}
+.hero p{margin:0 0 26px;font-size:1.12rem;line-height:1.85;color:#dcebe3;max-width:34em}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn{display:inline-block;padding:11px 24px;border-radius:999px;text-decoration:none;
+  font-size:1rem;font-weight:700;background:#fff;color:var(--green)}
+.hero .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.hero .pattern{position:absolute;inset:0;opacity:.14;pointer-events:none}
+
+/* ---------- book line ---------- */
+.bookbar{max-width:1000px;margin:0 auto;padding:0 22px}
+.bookbar a{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;text-decoration:none;color:var(--ink);
+  border-bottom:1px solid var(--line);padding:22px 0}
+.bookbar b{font-size:1.05rem;color:var(--green)}
+.bookbar span{font-size:.95rem;color:var(--muted)}
+
+/* ---------- content ---------- */
+main{max-width:1000px;margin:0 auto;padding:34px 22px 40px}
+h1{font-size:2rem;line-height:1.45;margin:.1em 0 .5em;font-weight:700}
+h2{font-size:1.25rem;margin:34px 0 10px;font-weight:700}
+.ref{color:var(--muted);margin:0 0 28px;font-size:.98rem}
+.dua{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 26px;
+  font-size:1.42rem;line-height:2.45;margin:0 0 28px}
+.en{direction:ltr;text-align:left;color:#3c4a43;font-size:.98rem;line-height:1.8}
+ul{padding-inline-start:22px}
+li{margin:.3em 0}
+.src{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+
+/* ---------- index list (typography, no boxes) ---------- */
+.section-label{font-size:.82rem;letter-spacing:.12em;color:var(--muted);margin:6px 0 2px}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:6px}
+.list a{display:block;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.list a:hover b{color:var(--green)}
+.list b{display:block;font-size:1.12rem;line-height:1.6;font-weight:700;transition:color .15s}
+.list span{display:block;font-size:.88rem;color:var(--muted);margin-top:2px}
+
+/* legacy grid/card kept so older pages still render sensibly */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:26px;margin-top:24px}
+.card{text-decoration:none;color:inherit}
+.card img,.card svg{width:100%;display:block;border-radius:10px}
+.card div{padding:10px 0 0}
+.card b{display:block;font-size:1.05rem}
+.card span{font-size:.85rem;color:var(--muted)}
+
+footer{max-width:1000px;margin:20px auto 0;padding:26px 22px 46px;color:var(--muted);
+  font-size:.88rem;border-top:1px solid var(--line)}
+footer a{color:var(--green);text-decoration:none}
+
+@media (max-width:720px){
+  body{font-size:18px}
+  .hero .wrap{padding:44px 20px 40px}
+  .hero h1{font-size:2rem}
+  .hero p{font-size:1.02rem}
+  .list{grid-template-columns:1fr;gap:0}
+  main{padding:26px 20px 34px}
+  h1{font-size:1.65rem}
+  .dua{font-size:1.24rem;padding:20px}
 }
