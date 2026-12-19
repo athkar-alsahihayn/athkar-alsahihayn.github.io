@@ -9,10 +9,16 @@
     "/book/kitab.html":"/kitab.html","/book/book/":"/book.html",
     "/kitab":"/kitab.html","/kitab/":"/kitab.html",
     "/search":"/search.html","/search/":"/search.html",
-    "/index":"/","/home":"/"
+    "/index":"/","/home":"/",
+    "/quran":"/quran/","/hadith":"/hadith/","/books":"/book/"
   };
   var p=location.pathname.replace(/\/+/g,'/');
-  if(map[p]){ location.replace(map[p]); }
+  var h=location.hash||'';
+  var m;
+  if(map[p]){ location.replace(map[p]+h); return; }
+  if((m=p.match(/^\/quran\/(\d{1,3})\/?$/))){ location.replace('/quran/'+parseInt(m[1],10)+'.html'+h); return; }
+  if((m=p.match(/^\/dhikr\/([a-z0-9-]+)\/$/))){ location.replace('/dhikr/'+m[1]+'.html'+h); return; }
+  if((m=p.match(/^\/book\/([a-z0-9-]+)$/))){ location.replace('/book/'+m[1]+'/'+h); return; }
 })();
 </script>
 </head><body>

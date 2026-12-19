@@ -76,6 +76,10 @@ footer a{color:var(--green);text-decoration:none}
 .listen select{font:inherit;font-size:.95rem;padding:7px 10px;border:1px solid var(--line);
   border-radius:8px;background:var(--paper);color:var(--ink)}
 .listen audio{flex:1 1 220px;min-width:170px;height:36px}
+.listen .dl{display:inline-block;padding:7px 14px;border:1px solid var(--green);border-radius:8px;
+  color:var(--green);text-decoration:none;font-size:.9rem;font-weight:700;white-space:nowrap}
+.listen .dl:hover{background:var(--green);color:#fff}
+
 @media (max-width:720px){
   .listen{gap:9px;padding:12px 13px}
   .listen audio{flex:1 1 100%}
