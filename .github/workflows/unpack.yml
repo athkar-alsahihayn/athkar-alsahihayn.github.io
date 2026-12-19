@@ -2,21 +2,21 @@ name: unpack-quran
 on:
   push:
     paths:
-      - 'quran.zip'
+      - 'quran*.zip'
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
   unpack:
-    if: ${{ hashFiles('quran.zip') != '' }}
+    if: ${{ hashFiles('quran*.zip') != '' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack quran.zip into the repo
+      - name: Unpack the quran zip into the repo
         run: |
-          unzip -o quran.zip -d .
-          rm -f quran.zip
+          for z in quran*.zip; do unzip -o "$z" -d .; rm -f "$z"; done
           git config user.name "athkar-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git commit -m "Unpack quran section [skip ci]"
+          git commit -m "Unpack quran section [skip ci]" || echo "nothing to commit"
           git push
