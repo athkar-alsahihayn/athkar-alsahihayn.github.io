@@ -55,3 +55,6 @@ body{background:#fbfaf6}
 .cover .cs{color:#dcebe3;font-family:"Noto Naskh Arabic",serif;margin-top:12px;font-size:clamp(18px,4.4vw,21px)}
 .cover p{color:#eef6f1;max-width:620px;margin:26px auto 0;text-align:center;font-size:clamp(17px,4.2vw,19px);line-height:1.9}
 .cover .cf{color:#c9ded4;margin-top:26px;font-size:15.5px}
+.cover a{background:#fff !important;color:#0f5b45 !important;border-color:#fff !important;font-weight:700}
+.cover a[href$=".pdf"]{background:transparent !important;color:#fff !important;border:1px solid rgba(255,255,255,.6) !important}
+.cover p[style*="font-size:14px"]{color:#c9ded4 !important}
