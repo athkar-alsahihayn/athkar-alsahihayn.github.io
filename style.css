@@ -69,6 +69,18 @@ footer{max-width:1000px;margin:20px auto 0;padding:26px 22px 46px;color:var(--mu
   font-size:.88rem;border-top:1px solid var(--line)}
 footer a{color:var(--green);text-decoration:none}
 
+/* ---------- listen block ---------- */
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 24px;padding:13px 16px;
+  border:1px solid var(--line);border-radius:12px;background:#fff}
+.listen-l{font-size:.9rem;color:var(--muted)}
+.listen select{font:inherit;font-size:.95rem;padding:7px 10px;border:1px solid var(--line);
+  border-radius:8px;background:var(--paper);color:var(--ink)}
+.listen audio{flex:1 1 220px;min-width:170px;height:36px}
+@media (max-width:720px){
+  .listen{gap:9px;padding:12px 13px}
+  .listen audio{flex:1 1 100%}
+}
+
 /* ---------- Quran ---------- */
 .quran{font-size:1.48rem;line-height:2.8;margin:8px 0 0;text-align:justify;text-align-last:right}
 .quran .ayah{margin:0 0 10px;padding:8px 4px;border-radius:10px}
