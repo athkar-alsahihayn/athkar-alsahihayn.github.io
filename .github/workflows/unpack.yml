@@ -1,8 +1,8 @@
-name: unpack-quran
+name: unpack-zips
 on:
   push:
     paths:
-      - 'quran*.zip'
+      - '*.zip'
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,14 +11,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack the quran zip into the repo
+      - name: Unpack any zip at the repo root, then remove it
         run: |
           shopt -s nullglob
-          zips=(quran*.zip)
-          if [ ${#zips[@]} -eq 0 ]; then echo "no quran zip to unpack"; exit 0; fi
-          for z in "${zips[@]}"; do unzip -o "$z" -d .; rm -f "$z"; done
+          zips=(*.zip)
+          if [ ${#zips[@]} -eq 0 ]; then echo "no zip to unpack"; exit 0; fi
+          for z in "${zips[@]}"; do echo "unpacking $z"; unzip -o "$z" -d .; rm -f "$z"; done
           git config user.name "athkar-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git commit -m "Unpack quran section [skip ci]" || echo "nothing to commit"
+          git commit -m "Unpack site zips [skip ci]" || echo "nothing to commit"
           git push
