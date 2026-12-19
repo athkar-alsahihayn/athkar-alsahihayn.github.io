@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap');
+:root{--paper:#fbfaf6;--ink:#16211c;--green:#0f5b45;--green-deep:#0a3d2e;--muted:#6f7d75;--line:#e6e2d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Georgia,serif;font-size:17px;line-height:1.65}
+.wrap{max-width:880px;margin:0 auto}
+header{padding:20px 20px 16px;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+header a{color:var(--ink);text-decoration:none;font-weight:700}
+header a.brand{color:var(--green);font-size:1.12rem;letter-spacing:.01em}
+header nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+header nav a{font-weight:400;font-size:.9rem;color:var(--muted)}
+header nav a:hover{color:var(--green)}
+main{max-width:880px;margin:0 auto;padding:30px 20px 40px}
+h1{font-size:1.9rem;line-height:1.25;margin:.2em 0 .4em;letter-spacing:-.01em}
+h2.sec{font-size:1.1rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:44px 0 6px}
+p.lede{font-size:1.06rem;color:#3c4a43;margin:0 0 26px;max-width:38em}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+.list a{display:block;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.list a:hover b{color:var(--green)}
+.list b{display:block;font-size:1.02rem}
+.list span{display:block;font-size:.86rem;color:var(--muted);margin-top:3px}
+.list em{display:block;font-size:.8rem;color:var(--muted);font-style:normal;margin-top:4px}
+.entry{border-bottom:1px solid var(--line);padding:26px 0 22px}
+.src-line{font-size:.82rem;letter-spacing:.04em;color:var(--muted);margin:0 0 10px;text-transform:none}
+p.ar{font-family:"Noto Naskh Arabic",Georgia,serif;font-size:1.42rem;line-height:2.3;margin:0 0 14px;text-align:right}
+p.en{font-size:1rem;color:#2b3833;margin:0 0 10px}
+p.cite{font-size:.8rem;color:var(--muted);margin:0}
+p.cite a{color:var(--green);text-decoration:none}
+p.note{font-size:.9rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+footer{max-width:880px;margin:0 auto;padding:24px 20px 50px;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+@media (max-width:700px){body{font-size:16px}h1{font-size:1.5rem}.list{grid-template-columns:1fr;gap:0}
+  p.ar{font-size:1.3rem;line-height:2.1}}
