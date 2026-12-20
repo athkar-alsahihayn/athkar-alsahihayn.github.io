@@ -2,14 +2,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>بحث في القرآن الكريم — بالكلمة أو العبارة | أذكار الصحيحين</title>
 <meta name="description" content="ابحث في نص القرآن الكريم كلمة أو عبارة، والنتيجة ترجع بالآية وسورتها ورقمها ورابطها المباشر.">
-<link rel="stylesheet" href="../style.css"></head><body>
+<link rel="stylesheet" href="../style.css"><link rel="canonical" href="https://athkar-alsahihayn.github.io/quran/search.html">
+</head><body>
 <header><div class="wrap"><a class="brand" href="../index.html">أذكار الصحيحين</a>
-<nav><a href="../index.html">الأذكار</a><a href="index.html">القرآن</a><a href="../book/">الكتب</a><a href="../search.html">بحث</a></nav></div></header>
+<nav><a href="../index.html">الأذكار</a><a href="index.html">القرآن</a><a href="../book/">الكتب</a><a href="../mawdu/">موضوعات</a><a href="../search.html">بحث</a></nav></div></header>
 <main><h1>بحث في القرآن</h1>
 <p class="ref">اكتب كلمة أو عبارة بلا تشكيل؛ البحث يتجاهل التشكيل وأشكال الألف والياء.</p>
 <input id="q" type="search" placeholder="مثال: الرحمن، الصبر، لا إله إلا الله" style="width:100%;padding:12px 14px;font:inherit;border:1px solid #e6e2d8;border-radius:10px;background:#fff">
 <p id="st" class="ref"></p><div id="res" class="list"></div></main>
-<footer>النص بالرسم العثماني من مصدر مُحقَّق.</footer>
+<footer>النص بالرسم العثماني من مصدر مُحقَّق.<br><div class="sitefoot"><a href="../about.html">من نحن</a> · <a href="../contact.html">تواصل معنا</a> · <a href="../report.html">بلّغ عن خطأ أو تصحيح</a></div></footer>
 <script>
 var IDX=null;
 function norm(s){return s.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[^\u0621-\u064a0-9 ]/g,' ').replace(/\s+/g,' ').trim();}
