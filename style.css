@@ -111,3 +111,9 @@ footer a{color:var(--green);text-decoration:none}
   h1{font-size:1.65rem}
   .dua{font-size:1.24rem;padding:20px}
 }
+
+.subfoot{margin:14px 0 0}
+.subform{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.95rem}
+.subform label{color:var(--muted)}
+.subform input[type=email]{padding:9px 12px;border:1px solid var(--line);border-radius:999px;font-family:inherit;font-size:.95rem;min-width:200px;background:#fff;color:var(--ink)}
+.subform button{padding:9px 20px;border:0;border-radius:999px;background:var(--green);color:#fff;font-family:inherit;font-size:.95rem;font-weight:700;cursor:pointer}
