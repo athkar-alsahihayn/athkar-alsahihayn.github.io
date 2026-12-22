@@ -1,0 +1,49 @@
+/* Quran, English edition */
+.switch{display:inline-flex;align-items:center;border:1px solid #ddd6c6;border-radius:999px;
+  overflow:hidden;margin:0 0 18px;background:#fff}
+.switch a.ed{padding:9px 20px;font-size:.86rem;font-weight:700;color:var(--muted);text-decoration:none}
+.switch a.ed:hover{color:var(--green)}
+.switch a.ed.on{background:var(--green-deep);color:#f4ecd9}
+.switch a.ed+a.ed{border-left:1px solid #ddd6c6}
+
+.srcnote{font-size:.84rem;color:var(--muted);margin:0 0 22px;max-width:44em;line-height:1.6}
+
+.listen{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid var(--line);
+  background:#fff;border-radius:12px;padding:12px 14px;margin:0 0 4px}
+.listen-l{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.listen select{font:inherit;font-size:.88rem;padding:7px 10px;border:1px solid var(--line);
+  border-radius:8px;background:#fff;max-width:100%}
+.listen audio{height:38px;max-width:100%}
+.dl{font-size:.84rem;font-weight:700;color:var(--green);text-decoration:none;
+  border:1px solid var(--line);border-radius:8px;padding:7px 12px}
+.dl:hover{border-color:#c9bfa4}
+
+.pa-note{font-size:.86rem;color:var(--muted);margin:12px 0 0}
+.pa-note b{color:var(--ink)}
+
+.quran{margin:20px 0 0}
+.ayah{border-bottom:1px solid var(--line);padding:18px 0}
+.ayah:last-child{border-bottom:0}
+.anum-row{display:flex;align-items:center;gap:9px;margin:0 0 8px}
+.anum{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;
+  border-radius:999px;border:1px solid #ddd6c6;color:var(--muted);font-size:.78rem;font-weight:700;
+  text-decoration:none}
+.anum:hover{border-color:var(--green);color:var(--green)}
+.pa{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;
+  border-radius:999px;border:1px solid #ddd6c6;background:#fff;color:var(--green);cursor:pointer;
+  padding:0;transition:background .15s,border-color .15s}
+.pa svg{width:20px;height:20px;fill:currentColor;display:block}
+.pa:hover{background:#f6f4ec;border-color:#c9bfa4}
+.pa.playing{background:var(--green-deep);border-color:var(--green-deep);color:#f4ecd9}
+
+.ayah p.tr{font-style:italic;color:#5f6f67;margin:0 0 5px;font-size:.98rem;line-height:1.7}
+.ayah p.en{margin:0;font-size:1.04rem;color:#26332d;line-height:1.7}
+p.ref{font-size:.9rem;color:var(--muted)}
+p.ref a{color:var(--green);text-decoration:none;margin-right:10px}
+@media (max-width:700px){
+  .listen{gap:10px;padding:12px}
+  .listen audio{width:100%}
+  .pa{width:46px;height:46px}
+  .pa svg{width:23px;height:23px}
+  .ayah{padding:16px 0}
+}
