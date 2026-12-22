@@ -205,3 +205,97 @@ main h1::before,.hero h1::before{
 
 /* gold rule above footer keeps its ornament */
 footer::before{width:72px;height:2px;background:var(--gold)}
+
+/* ============ v3 · deep-green header + photographic hero ============ */
+header{
+  background:#0b3d2e;
+  border-bottom:1px solid rgba(201,165,94,.5);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23c9a55e' stroke-opacity='0.11' stroke-width='1'%3E%3Cpath d='M48 6 L59 37 L90 48 L59 59 L48 90 L37 59 L6 48 L37 37 Z'/%3E%3Ccircle cx='48' cy='48' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:96px 96px;
+}
+header .wrap{background:transparent;padding:14px 24px}
+header a{color:#f4ecd9}
+header a.brand{color:#f8f2e4;font-size:1.72rem;display:inline-flex;align-items:center;gap:11px}
+header a.brand::after{display:none}
+header a.brand::before{
+  content:"";width:19px;height:19px;flex:0 0 19px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M16.6 3.6a9 9 0 1 0 0 16.8A7.4 7.4 0 0 1 16.6 3.6Z' fill='%23c9a55e'/%3E%3C/svg%3E") no-repeat center/contain;
+}
+header nav a{color:rgba(244,236,217,.8)}
+header nav a:hover{color:#e8cd93}
+
+/* --- hero: photographic, light, ivory veil --- */
+.hero-photo{position:relative;overflow:hidden;background:#efe9dc;color:#0b3d2e;padding:0;
+  border-bottom:1px solid rgba(201,165,94,.45);min-height:520px;display:flex;align-items:center}
+.hero-photo .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  object-position:50% 30%;filter:saturate(1.03) brightness(1.03)}
+.hero-photo .hero-veil{position:absolute;inset:0;display:block;
+  background:radial-gradient(58% 46% at 50% 44%,rgba(255,253,247,.55),rgba(255,253,247,0) 72%),
+             linear-gradient(180deg,rgba(253,250,243,.62) 0%,rgba(253,250,243,.16) 26%,rgba(253,250,243,.10) 48%,rgba(252,248,238,.72) 82%,rgba(250,245,234,.94) 100%)}
+.hero-photo .hero-inner{position:relative;z-index:2;width:100%;max-width:1040px;margin:0 auto;
+  padding:56px 24px 80px;text-align:center}
+.hero-photo h1::before{display:none}
+.hero-photo h1{color:#0b3d2e;font-size:clamp(2.8rem,5.6vw,4.4rem);line-height:1.22;margin:0 0 10px;
+  text-shadow:0 1px 0 rgba(255,255,255,.9),0 0 30px rgba(255,253,247,.95),0 0 60px rgba(255,253,247,.8)}
+.hero-orn{width:150px;height:auto;display:block;margin:0 auto 10px;
+  filter:drop-shadow(0 1px 0 rgba(255,255,255,.9))}
+.hero-tag{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 30px;
+  font-size:1.18rem;font-weight:600;color:#123c2e;max-width:none;
+  text-shadow:0 1px 0 rgba(255,255,255,.98),0 0 26px rgba(255,253,247,1)}
+.hero-tag::before,.hero-tag::after{content:"";height:1px;width:min(96px,13vw);
+  background:linear-gradient(90deg,rgba(169,134,63,0),#a9863f)}
+.hero-tag::after{background:linear-gradient(270deg,rgba(169,134,63,0),#a9863f)}
+.hero-entries{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 auto 26px;max-width:840px}
+.hero-entries a{display:flex;flex-direction:column;align-items:center;gap:11px;padding:18px 8px 15px;
+  text-decoration:none;color:#0b3d2e;background:rgba(255,253,247,.86);
+  border:1px solid rgba(201,165,94,.55);border-radius:14px;
+  box-shadow:0 2px 10px rgba(30,45,35,.08);
+  transition:background .18s,border-color .18s,transform .18s,box-shadow .18s}
+.hero-entries a:hover{background:#fffdf7;border-color:#a9863f;transform:translateY(-2px);
+  box-shadow:0 6px 18px rgba(30,45,35,.12)}
+.hero-entries .ic{width:46px;height:46px;border-radius:999px;border:1px solid rgba(169,134,63,.6);
+  display:flex;align-items:center;justify-content:center;color:#a9863f;background:rgba(255,255,255,.6)}
+.hero-entries .ic svg{width:23px;height:23px;display:block}
+.hero-entries b{font-size:1rem;font-weight:700}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:2px}
+.hero-pill{display:inline-block;padding:13px 38px;border-radius:999px;text-decoration:none;font-weight:700;
+  font-size:1.02rem;color:#12352a;background:linear-gradient(180deg,#e6c98f,#c9a055);border:1px solid #a9863f;
+  box-shadow:0 5px 16px rgba(120,90,35,.25)}
+.hero-pill:hover{background:linear-gradient(180deg,#edd3a0,#d3aa60)}
+.hero-ghost{display:inline-block;padding:13px 30px;border-radius:999px;text-decoration:none;font-weight:700;
+  font-size:1.02rem;color:#0b3d2e;border:1px solid rgba(11,61,46,.4);background:rgba(255,253,247,.7)}
+.hero-ghost:hover{border-color:#a9863f;color:#0a3a2c;background:#fffdf7}
+.hero-credit{position:absolute;z-index:2;inset-inline-start:0;bottom:0;margin:0;padding:0 16px 7px;
+  font-size:.64rem;color:rgba(30,60,48,.6);text-align:start;width:100%;max-width:none}
+.hero-credit a{color:rgba(30,60,48,.6);text-decoration:underline}
+
+/* --- hero variant: photo band + text on ivory below --- */
+.hero-photo.is-band{display:block;min-height:0;background:#fdfbf6;color:#171b19}
+.hero-photo.is-band .hero-img{position:relative;height:clamp(220px,31vw,370px);width:100%;
+  display:block;object-fit:cover;object-position:50% 52%}
+.hero-photo.is-band .hero-veil{display:none}
+.hero-photo.is-band .hero-inner{padding:30px 24px 40px}
+.hero-photo.is-band h1{text-shadow:none;font-size:clamp(2.3rem,4.4vw,3.5rem)}
+.hero-photo.is-band .hero-tag{color:#4a5a52;text-shadow:none}
+.hero-photo.is-band .hero-entries a{background:#fff;border-color:#e2d6b8;box-shadow:0 1px 6px rgba(30,45,35,.05)}
+.hero-photo.is-band .hero-entries a:hover{background:#fbf6ea;border-color:#c9a55e}
+.hero-photo.is-band .hero-entries .ic{background:#fdfaf2}
+.hero-photo.is-band .hero-ghost{background:transparent;border-color:#cfc2a4}
+.hero-photo.is-band .hero-credit{position:relative;padding:0 24px 12px;color:#9aa096;text-align:start;max-width:1040px;margin:0 auto}
+.hero-photo.is-band .hero-credit a{color:#9aa096}
+
+@media (max-width:720px){
+  header a.brand{font-size:1.4rem}
+  .hero-photo{min-height:0;display:block}
+  .hero-photo .hero-inner{padding:34px 18px 26px}
+  .hero-photo h1{font-size:clamp(2.15rem,9vw,2.9rem)}
+  .hero-tag{font-size:1rem;gap:10px;margin-bottom:22px}
+  .hero-entries{grid-template-columns:1fr 1fr;gap:10px}
+  .hero-entries a{padding:14px 6px 12px}
+  .hero-entries .ic{width:38px;height:38px}
+  .hero-entries .ic svg{width:20px;height:20px}
+  .hero-entries b{font-size:.87rem}
+  .hero-pill,.hero-ghost{padding:12px 24px;font-size:.94rem}
+  .hero-photo.is-band .hero-img{height:clamp(180px,44vw,260px)}
+  .hero-credit{position:relative;z-index:3;padding:4px 16px 12px;font-size:.6rem;text-align:center}
+}
