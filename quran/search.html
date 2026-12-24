@@ -14,10 +14,12 @@
 <script>
 var IDX=null;
 function norm(s){return s.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[^\u0621-\u064a0-9 ]/g,' ').replace(/\s+/g,' ').trim();}
-function run(){var q=norm(document.getElementById('q').value),box=document.getElementById('res'),st=document.getElementById('st');
+function coll(s){return norm(s).replace(/[اوي]/g,'');}
+function prep(){for(var i=0;i<IDX.length;i++){if(IDX[i].length<4)IDX[i].push(coll(IDX[i][2]));}}
+function run(){var raw=document.getElementById('q').value,q=norm(raw),qc=coll(raw),box=document.getElementById('res'),st=document.getElementById('st');
  if(q.length<2){box.innerHTML='';st.textContent='';return;}
- if(!IDX){st.textContent='جارٍ تحميل الفهرس…';fetch('search-index.json').then(function(r){return r.json()}).then(function(d){IDX=d;run();});return;}
- var out=[],i,a;for(i=0;i<IDX.length&&out.length<200;i++){a=IDX[i];if(a[2].indexOf(q)>-1)out.push(a);}
+ if(!IDX){st.textContent='جارٍ تحميل الفهرس…';fetch('search-index.json').then(function(r){return r.json()}).then(function(d){IDX=d;prep();run();});return;}
+ var out=[],i,a;for(i=0;i<IDX.length&&out.length<200;i++){a=IDX[i];if(a[3].indexOf(qc)>-1)out.push(a);}
  st.textContent=out.length?('نتائج: '+out.length+(out.length>=200?' (أول ٢٠٠)':'')):'لا نتيجة';
  box.innerHTML=out.map(function(a){return '<a href="'+a[0]+'.html#a'+a[1]+'"><b>سورة '+a[0]+' — الآية '+a[1]+'</b><span>'+a[2].slice(0,90)+'</span></a>'}).join('');}
 document.getElementById('q').addEventListener('input',run);
